@@ -18,11 +18,13 @@
     "a50d5ddaea0e56c0cc8862614b83fb5a43cfca8f7e895dc82942cd52bb4d9088": [
       "wss://relay.nostrmap.net",
       "wss://relay.noeudlibre.fr",
+      "wss://relay.ditto.pub",
       "wss://nos.lol"
     ],
     "f2ed5b5ac360c45eae5b142f62efff905a949dcabdfaf781502c6804bec30168": [
       "wss://relay.nostrmap.net",
       "wss://relay.noeudlibre.fr",
+      "wss://relay.ditto.pub",
       "wss://nos.lol"
     ]
   }
